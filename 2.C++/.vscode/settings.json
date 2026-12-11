@@ -1,0 +1,20 @@
+{
+  "files.associations": {
+    "iostream": "cpp"
+  },
+
+  "configurations": [
+    {
+      "name": "Win32",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "C:/mysql-connector-c++-9.7/include"
+      ],
+      "compilerPath": "C:/MinGW/bin/g++.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cStandard": "c11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}

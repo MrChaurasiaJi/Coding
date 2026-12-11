@@ -1,0 +1,16 @@
+# Compiled binaries and build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.class
+
+# Competitive Programming Helper metadata
+.cph/
+
+# Local databases
+*.db
+*.sqlite
+
+# VS Code extension runtime artifacts
+.github/modernize/
